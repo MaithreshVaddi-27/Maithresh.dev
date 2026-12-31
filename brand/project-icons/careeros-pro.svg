@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="t">
+  <title id="t">CareerOS-Pro</title>
+  <style>
+    svg { --plate: #141821; --border: #252e40; --ink: #f4f2ed; --accent: #60a5fa; --accent-fill: rgba(37, 99, 235, 0.16); }
+    @media (prefers-color-scheme: light) {
+      svg { --plate: #f3eee4; --border: #d5ccbc; --ink: #181614; --accent: #1a44bf; --accent-fill: rgba(29, 78, 216, 0.10); }
+    }
+  </style>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="var(--plate)" stroke="var(--border)" stroke-width="2"/>
+  <path d="M14 17h36L36 33v14l-8 4V33z" fill="var(--accent-fill)" stroke="var(--ink)" stroke-width="2.75" stroke-linejoin="round"/>
+  <circle cx="44" cy="22" r="4" fill="var(--accent)"/>
+</svg>

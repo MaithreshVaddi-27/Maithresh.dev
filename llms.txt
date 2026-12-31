@@ -1,0 +1,19 @@
+# Maithresh Vaddi — AI · Generative AI · Agentic AI & Backend Engineer
+
+> Portfolio of Maithresh Vaddi (B.Tech CSE, KMIT Hyderabad, 2027, CGPA 8.0/10). 5 core AI/agentic systems and 13 automation workflows covering local-first RAG verification, Model Context Protocol (MCP) tool orchestration, and deterministic backend pipelines. Open to full-time and internship opportunities in AI, Generative AI, Agentic AI and Backend — Hyderabad first, then Visakhapatnam, Vijayawada, Bengaluru and the rest of South India, on-site, hybrid, or remote.
+
+## Primary Links
+
+- Portfolio: https://maithresh.pages.dev/
+- GitHub: https://github.com/MaithreshVaddi-27
+- LinkedIn: https://www.linkedin.com/in/maithreshvaddi/
+- Email: mailto:maithreshvaddi16@gmail.com
+
+## Featured Systems
+
+- [CiteLatch](https://github.com/MaithreshVaddi-27/Citelatch): Local-first 8-stage RAG with claim-level verification and selective abstention (lead author; ONNX BGE-small + BM25 RRF, atomic claim decomposition, NLI verification, SHA-256/temporal audit, bounded LangGraph recovery — 1 retry by default at config 1.39 then abstain, MCP server over stdio, MLX/llama.cpp/Ollama/Gemini; 1,206 backend tests at 84.51% coverage + 134 Vitest tests; frozen 27-query v1.39 baseline: Recall@8 0.9583, Ollama granite4.2:3b 22/27 at 0.7632 citation correctness on 19/19, MLX Llama-3.2-3B-Instruct-4bit 22/27 at 1.0000 on 16/19).
+- [Open Skillbook](https://github.com/MaithreshVaddi-27/open-skillbook): Portable v1.9.0 `agentskills.io` catalog of 68 engineering Agent Skills backed by 62 zero-dependency Python 3.10+ stdlib verification helpers, 219 reference playbooks, 85 golden rubrics, 177 trigger queries, 21 verifier-backed fixtures, and 177 unit tests across 3-OS × 3-Python CI.
+- [Agentic DocuChat](https://github.com/MaithreshVaddi-27/MCP_Agentic_DocuChat): Local-first PDF RAG with page-level citations, ChromaDB content-hash caching, Composio MCP tools, and 102 unit tests across 5 modules.
+- [Resume Crew](https://github.com/MaithreshVaddi-27/Resume_Crew): Evidence-only resume-to-JD match reports with MLX-LM/Ollama local inference, 9 exported artifacts per run, Docker support, optional authenticated Gradio tunnel (ngrok removed), and 52 pytest functions across 8 modules.
+- [CareerOS-Pro](https://github.com/MaithreshVaddi-27/CareerOS-Pro): Self-hosted job-intelligence platform with deterministic normalization/deduplication, FastAPI, SQLAlchemy, MySQL, Qdrant, React 19, live URL scraping, Gemini grounding, and 261 collected pytest cases across 17 test suites (human_review interrupt exists in LangGraph; HTTP approval API not yet exposed).
+- [MCP Agents Suite](https://github.com/MaithreshVaddi-27/MCP_SkillMap_Agent) (Extended Archive): Four multi-turn CLI agents over Composio MCP and LangGraph memory — SkillMap, SalaryInsights, CourseFinder, and a draft-only Email Inbox Summarizer.

@@ -1,0 +1,51 @@
+# Weekly contribution-snapshot refresh.
+#
+# deploy-pages.yml refreshes the snapshot during GitHub Pages builds without
+# committing back to main. This workflow keeps the committed baseline fresh on
+# main and commits only when src/data/contributions.json actually changed.
+
+name: refresh contribution snapshot
+
+on:
+  schedule:
+    # Monday 00:00 UTC — weekly is plenty; the live API covers intraday.
+    - cron: '0 0 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-contrib
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Regenerate contribution snapshot
+        run: node scripts/refresh-contributions.mjs
+
+      - name: Commit when the snapshot changed
+        run: |
+          # checkout@v4 leaves a detached HEAD, on which `git pull --rebase`
+          # refuses to run — commit where we are, rebase onto the fetched tip,
+          # push HEAD:<branch> explicitly.
+          if git diff --quiet -- src/data/contributions.json; then
+            echo "snapshot unchanged — nothing to commit"
+            exit 0
+          fi
+          git config user.name "Maithresh Vaddi"
+          git config user.email "maithreshvaddi16@gmail.com"
+          git add src/data/contributions.json
+          git commit -m "chore: refresh contribution snapshot"
+          git fetch origin "${{ github.ref_name }}"
+          git rebase "origin/${{ github.ref_name }}"
+          git push origin "HEAD:${{ github.ref_name }}"

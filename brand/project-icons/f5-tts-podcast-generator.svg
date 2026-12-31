@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="t">
+  <title id="t">F5-TTS Podcast Generator</title>
+  <style>
+    svg { --plate: #141821; --border: #252e40; --ink: #f4f2ed; --accent: #60a5fa; }
+    @media (prefers-color-scheme: light) {
+      svg { --plate: #f3eee4; --border: #d5ccbc; --ink: #181614; --accent: #1a44bf; }
+    }
+  </style>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="var(--plate)" stroke="var(--border)" stroke-width="2"/>
+  <g stroke="var(--ink)" stroke-width="3" stroke-linecap="round"><path d="M16 27v10M23 21v22M30 25v14M44 27v10"/></g>
+  <path d="M37 18v28" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="51" cy="32" r="3" fill="var(--accent)"/>
+</svg>

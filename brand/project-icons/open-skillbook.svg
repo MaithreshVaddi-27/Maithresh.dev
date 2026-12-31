@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="t">
+  <title id="t">Open Skillbook</title>
+  <style>
+    svg { --plate: #141821; --border: #252e40; --ink: #f4f2ed; --muted: #a1a8b5; --accent: #60a5fa; --accent-fill: rgba(37, 99, 235, 0.16); }
+    @media (prefers-color-scheme: light) {
+      svg { --plate: #f3eee4; --border: #d5ccbc; --ink: #181614; --muted: #575046; --accent: #1a44bf; --accent-fill: rgba(29, 78, 216, 0.10); }
+    }
+  </style>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="var(--plate)" stroke="var(--border)" stroke-width="2"/>
+  <path d="M32 19c-4.5-3.4-10-4.4-15-3.2v30c5-1.2 10.5-.2 15 3.2 4.5-3.4 10-4.4 15-3.2v-30c-5-1.2-10.5-.2-15 3.2z" fill="var(--accent-fill)" stroke="var(--ink)" stroke-width="2.75" stroke-linejoin="round"/>
+  <path d="M32 19v30" stroke="var(--ink)" stroke-width="2"/>
+  <path d="M22 26h6M22 32h6M22 38h4" stroke="var(--muted)" stroke-width="2.25" stroke-linecap="round"/>
+  <path d="M37 30l3 3 6-6.5" fill="none" stroke="var(--accent)" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

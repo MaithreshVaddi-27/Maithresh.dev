@@ -1,0 +1,14 @@
+{
+  "name": "Maithresh Vaddi — AI/ML & Agentic Systems",
+  "short_name": "maithresh",
+  "description": "Systems Monograph portfolio of Maithresh Vaddi — AI/ML & Backend Engineer.",
+  "icons": [
+    { "src": "./brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./brand/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./brand/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "theme_color": "#0b0d11",
+  "background_color": "#0b0d11",
+  "display": "standalone",
+  "start_url": "../"
+}

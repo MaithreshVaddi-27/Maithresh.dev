@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="t">
+  <title id="t">Agentic DocuChat</title>
+  <style>
+    svg { --plate: #141821; --border: #252e40; --ink: #f4f2ed; --muted: #a1a8b5; --accent: #60a5fa; --accent-fill: rgba(37, 99, 235, 0.16); }
+    @media (prefers-color-scheme: light) {
+      svg { --plate: #f3eee4; --border: #d5ccbc; --ink: #181614; --muted: #575046; --accent: #1a44bf; --accent-fill: rgba(29, 78, 216, 0.10); }
+    }
+  </style>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="var(--plate)" stroke="var(--border)" stroke-width="2"/>
+  <rect x="13" y="14" width="28" height="36" rx="4" fill="none" stroke="var(--ink)" stroke-width="2.75"/>
+  <path d="M20 24h14M20 31h14M20 38h8" stroke="var(--muted)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M40 40h11v9l-6-4-5 4z" fill="var(--accent-fill)" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

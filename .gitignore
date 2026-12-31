@@ -1,0 +1,45 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Deps
+node_modules/
+.wrangler/
+*.log
+
+# Build output (rebuilt by `npm run build`, deployed from dist/)
+dist/
+
+# Local browser-automation scratch (reports, traces, screenshots)
+.playwright-cli/
+.playwright-mcp/
+output/
+
+# Internal tooling & local agent instruction files — never deploy, and never tracked
+.superpowers/
+.claude/
+AGENTS.md
+GEMINI.md
+/Projects/
+/my-Projects/
+My-Work/
+# Private portfolio reference, local resume draft & portrait drafts — kept on disk only, never tracked.
+docs/Project_Portfolio.md
+docs/Resume.pdf
+docs/portrait-concepts/
+docs/proffesional-passport-size-pic.png
+docs/Halftone Portrait*.jpg
+# Local agent/tool session state. This was only in .git/info/exclude, which is
+# local to one clone — a fresh clone or a collaborator would see it as untracked
+# noise. Anything that should be ignored for everyone belongs here.
+.freebuff/
+
+# Test scratch (ad-hoc local files only — the tracked tests/ suite always ships)
+test_*.md
+test_*.txt
+*.tmp
+*.bak
